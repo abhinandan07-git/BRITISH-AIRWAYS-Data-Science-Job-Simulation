@@ -141,6 +141,10 @@ Flights are grouped based on:
 
 Some visualizations generated during the analysis include:
 
+<img width="589" height="453" alt="image" src="https://github.com/user-attachments/assets/4f77464c-7367-4685-9953-41d6533dcc9e" />
+<img width="529" height="433" alt="image" src="https://github.com/user-attachments/assets/c7e03aa9-3db8-40f6-a787-748ec6e33973" />
+<img width="981" height="545" alt="image" src="https://github.com/user-attachments/assets/8401d861-7c0e-4f97-adf3-6b3192f37c52" />
+
 
 *(Presentations contain detailed visuals.)*
 
