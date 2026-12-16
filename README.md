@@ -11,7 +11,7 @@ The project combines:
 
 The goal is to demonstrate how data science can support strategic decision-making in the airline industry..
 
- ## 📂 Project Structure
+ ##  Project Structure
 
 ```
 ├── British_Airways_Virtual_Internship_Task_1_.ipynb   # Lounge Demand Analysis
@@ -20,7 +20,7 @@ The goal is to demonstrate how data science can support strategic decision-makin
 ├── customer_booking.csv                               # Booking dataset
 └── README.md                                          # Documentation
 ```
-**📁 1. Flight Schedule Dataset**
+** 1. Flight Schedule Dataset**
 
 File: British Airways Summer Schedule Dataset - Forage Data Science Task 1.xlsx
 
@@ -34,7 +34,7 @@ Contains detailed flight and passenger data used for lounge demand modeling.
 
 ⸻
 
-**📁 2. Customer Booking Dataset**
+** 2. Customer Booking Dataset**
 
 File: customer_booking.csv
 
