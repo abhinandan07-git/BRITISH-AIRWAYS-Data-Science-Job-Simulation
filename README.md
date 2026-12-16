@@ -1,6 +1,6 @@
-# ✈️ British Airways Job Simulation
+#  British Airways Job Simulation
 
-## 📌 Overview
+##  Overview
 
 This project is based on a real-world airline business scenario, focusing on flight operations analysis and customer booking prediction.
 
@@ -47,15 +47,15 @@ Contains customer booking behavior and preferences.
 * Preferences: baggage, meals, seat selection
 * Target Variable: booking_complete
 
-## 🚀 Installation
+##  Installation
 
-### 1️⃣ Clone the repository:
+### 1️ Clone the repository:
 
 ```bash
 https://github.com/abhinandan07-git/BRITISH-AIRWAYS-Data-Science-Job-Simulation.git
 ```
 
-### 2️⃣ Install dependencies:
+### 2️ Install dependencies:
 
 Ensure you have the following Python packages installed:
 
@@ -76,7 +76,7 @@ pip install pandas numpy matplotlib seaborn scikit-learn
 
 ## 🔍 Methodology
 
-**✈️ Task 1: Lounge Eligibility Modeling**
+** Task 1: Lounge Eligibility Modeling**
 
 **Step 1: Data Exploration**
 
@@ -111,7 +111,7 @@ Flights are grouped based on:
 
 ⸻
 
-**🤖 Task 2: Customer Booking Prediction**
+** Task 2: Customer Booking Prediction**
 
 **Data Preprocessing**
 
@@ -137,7 +137,7 @@ Flights are grouped based on:
 
 * Identify key drivers influencing booking completion
 
-## 📊 Visualizations
+##  Visualizations
 
 Some visualizations generated during the analysis include:
 
@@ -148,7 +148,7 @@ Some visualizations generated during the analysis include:
 
 *(Presentations contain detailed visuals.)*
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 * **Python**
 * **Pandas & NumPy** – Data analysis
@@ -156,7 +156,7 @@ Some visualizations generated during the analysis include:
 * **Scikit-learn** – Machine learning
 * **Random Forest** – Predictive modeling
 
-## 📌 Future Improvements
+##  Future Improvements
 
 * Use advanced models (XGBoost, LightGBM)
 * Improve lounge demand estimation using real data
@@ -164,7 +164,7 @@ Some visualizations generated during the analysis include:
 * Integrate real-time airline data
 * Automate reporting dashboards
 
-## 📌 Conclusion
+##  Conclusion
 
 This project demonstrates how data science can be applied to:
 
