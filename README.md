@@ -74,7 +74,7 @@ Install them with:
 pip install pandas numpy matplotlib seaborn scikit-learn
 ```
 
-## 🔍 Methodology
+##  Methodology
 
 ** Task 1: Lounge Eligibility Modeling**
 
